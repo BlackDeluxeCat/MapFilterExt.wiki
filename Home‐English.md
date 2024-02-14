@@ -46,7 +46,7 @@ The viewpoint of the wave window determines the range of waves to be displayed w
 The viewpoint can be shifted left and right, up and down, and horizontally scaled.
 * Press and hold the viewpoint button in the lower right corner to slide and expand.
 * Right-click and drag left and right to pan. For multi-finger touch mobile terminals, you can press and hold the first finger and slide the second finger to pan left and right.
-* The wave search box can be horizontally positioned to a specified wave.
+* The wave search box can horizontally locate a specified wave.
 
 ### Drag the bar
 Bar drag and drop to intuitively edit the start and end waves of the spawn group. It can be triggered by holding down and dragging with a non-right mouse button, or by holding down and dragging with one touch finger.
