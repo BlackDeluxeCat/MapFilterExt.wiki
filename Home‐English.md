@@ -26,7 +26,7 @@ Click to select a spawner bar, and the bar will be highlighted and the edit box 
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/33c817a4-68bf-4e45-9848-26ebadcff571" alt="Your image title" width="120"/>
 
-Mods allow you to edit more spawn properties:
+MFE allows you to edit more spawn properties:
 * Status effects
 * Items
 * Payloads
