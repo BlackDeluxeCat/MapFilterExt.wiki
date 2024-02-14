@@ -1,4 +1,4 @@
-_This page is partly machine translated based on [wiki/主页‐中文](../../wiki/主页‐中文)_
+_This page is partly machine translated based on [wiki/主页‐中文](../主页‐中文)_
 
 Welcome to the Wiki of MapFilterExt!
 
@@ -55,11 +55,11 @@ When this type of drag occurs, the color of the bar changes to lapis lazuli blue
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/f6fbba27-0c10-485a-a92a-2098a6d5fdf8" alt="Your image title" width="300"/>
 
-## Filter display and sorting
-Light up the view options button in the bottom right corner, and the view options box pops up.
+## Filter display and sort
+Check the view options button in the bottom right corner, and the view options box pops up.
 |1|2|3|4|5|6|7|
 |---|---|---|---|---|---|---|
-|With Status Effect|Carry Items|Carry Load|Filter Type|Filter Spawn Points|Sort Button|Reverse Sort Marquee|
+|With Status Effect|Has Items|Has Payloads|Filter Type|Filter Spawn Points|Sort Button|Reverse Sort Checkbox|
 
 Click on the corresponding sort button to reorder all bars, which will change the ordinate of the bars in the viewport. **Sorting operation is irreversible!**
 
@@ -68,7 +68,7 @@ Unlike vanilla editors, sorting here is triggered by a single click, which means
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/c72cef1e-5efa-4ae6-adb0-8d24795532de" alt="Your image title" width="200"/>
 
 ## View the chart
-Click the Chart button in the bottom right corner to render the chart in the overlay, and replace the view option box with the view option box of the chart. The function of the chart is basically the same as the original. 
+Click the Chart button in the bottom right to render the chart in the overlay, and replace the view option box with the view option box of the chart. The function of the chart is basically the same as vanilla. 
 The chart abscissa and wave windows are synchronized, allowing you to easily drag and drop.
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/c2493538-97f1-473c-a600-b8e5897d429e" alt="Your image title" width="400"/>
