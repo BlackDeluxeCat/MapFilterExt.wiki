@@ -19,7 +19,7 @@ Enter the map editor, and click the MFE WAVE INFO button on the "Map Info" page 
 |1|2|3|4|5|6|7|8|
 |---|---|---|---|---|---|---|---|
 |Wave window|Spawn group bar|Add button|Batch edit checkbox|Wave search box|Viewpoint buttons|View Options|Open chart|
-|Displays all spawn groups as bars.|Corresponds to each group. After marking the basic information of the group, click the pop-up edit box.|Add a new spawn group.|Enable batch editing.|Jump view to the specified wave.|Pan or zoom the viewport.|Pop-up view options to filter to specific spawn groups, or to sort them|Show wave chart on the overlay.|
+|Displays all spawn groups as bars.|Corresponds to each group. After marking the basic properties of the group, click to pop up edit box.|Add a new spawn group.|Enable batch editing.|Jump view to the specified wave.|Pan or zoom the viewport.|Pop-up view options to filter to specific spawn groups, or to sort them|Show wave chart on the overlay.|
 
 ## Edit spawn groups & batch edit
 Click to select a spawner bar, and the bar will be highlighted and the edit box will pop up. Here you can edit the start and end waves, wave intervals, shields, number of spawns, etc.
