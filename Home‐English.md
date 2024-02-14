@@ -18,7 +18,7 @@ Enter the map editor, and click the MFE WAVE INFO button on the "Map Info" page 
 
 |1|2|3|4|5|6|7|8|
 |---|---|---|---|---|---|---|---|
-|Wave window|Spawn group bar|Add button|Bulk edit marquee|Wave search box|Viewpoint buttons|View Options|Open chart|
+|Wave window|Spawn group bar|Add button|Batch edit checkbox|Wave search box|Viewpoint buttons|View Options|Open chart|
 |Displays all spawn groups as bars.|Corresponds to each group. After marking the basic information of the group, click the pop-up edit box.|Add a new spawn group.|Enable batch editing.|Jump view to the specified wave.|Pan or zoom the viewport.|Pop-up view options to filter to specific spawn groups, or to sort them|Show wave chart on the overlay.|
 
 ## Edit spawn groups & batch edit
@@ -33,7 +33,7 @@ MFE allows you to edit more spawn properties:
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/e9ad1417-5f54-461a-8c96-c02645ce2747" alt="Your image title" width="200"/>
 
-After lighting up the batch edit marquee, you can select multiple bars, and at the same time the edit box function changes, buttons and text boxes that do not support batch actions will be disabled.
+After lighting up the batch edit checkbox, you can select multiple bars, and at the same time the edit box will change, buttons and text boxes that do not support batch actions will be disabled.
 
 Any new edits made in the edit box will be synced to all selected bars. 
 
