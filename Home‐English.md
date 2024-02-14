@@ -38,8 +38,10 @@ After lighting up the batch edit marquee, you can select multiple bars, and at t
 Any new edits made in the edit box will be synced to all selected bars. 
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/1d122b1f-955f-46b9-9051-dbf9199bda56" alt="Your image title" width="300"/>
+
 ## Interface interaction
 ### Move the viewpoint
+
 The viewpoint of the wave window determines the range of waves to be displayed within the screen range. 
 The viewpoint can be shifted left and right, up and down, and horizontally scaled.
 * Press and hold the viewpoint button in the lower right corner to slide and expand.
@@ -52,6 +54,7 @@ Bar drag and drop to intuitively edit the start and end waves of the spawn group
 When this type of drag occurs, the color of the bar changes to lapis lazuli blue, and the group edit box is automatically hidden.
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/f6fbba27-0c10-485a-a92a-2098a6d5fdf8" alt="Your image title" width="300"/>
+
 ## Filter display and sorting
 Light up the view options button in the bottom right corner, and the view options box pops up.
 |1|2|3|4|5|6|7|
@@ -63,6 +66,7 @@ Click on the corresponding sort button to reorder all bars, which will change th
 Unlike vanilla editors, sorting here is triggered by a single click, which means you can still arrange the bars the way you like. 
 
 <img src="https://github.com/BlackDeluxeCat/MapFilterExt/assets/65377021/c72cef1e-5efa-4ae6-adb0-8d24795532de" alt="Your image title" width="200"/>
+
 ## View the chart
 Click the Chart button in the bottom right corner to render the chart in the overlay, and replace the view option box with the view option box of the chart. The function of the chart is basically the same as the original. 
 The chart abscissa and wave windows are synchronized, allowing you to easily drag and drop.
